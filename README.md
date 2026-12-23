@@ -2,7 +2,7 @@
 
 A small reporting project: Python cleaning, a SQLite database with SQL queries, and a Power BI dashboard.
 
-![Dashboard](dashboard/screenshot.png)
+![Dashboard](dashboard/Screenshot.png)
 
 ## Data
 AIHW MyHospitals, healthcare-associated *Staphylococcus aureus* bloodstream infections (SABSI) data extract, data as of 9 December 2026. Source: Australian Institute of Health and Welfare.
